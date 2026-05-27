@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Igor Fulchini 👋</h1>
 
-<p align="center">
+<p align="center"> 
   Estudante de ADS e desenvolvedor Full Stack em formação, focado em desenvolvimento web e evolução constante.
 </p>
 
